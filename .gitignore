@@ -1,0 +1,18 @@
+# Vivado generated project & build artifacts
+project_1/
+*.jou
+*.log
+*.str
+*.bit
+*.bin
+*.dcp
+.Xil/
+
+# Scratch / OS artifacts
+powershell
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
